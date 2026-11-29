@@ -3,7 +3,7 @@
 [Memcached](https://memcached.org) template for Runway. Simple, fast,
 multi-threaded in-memory key-value cache.
 
-Single instance. Nothing is kept on disk: a restart empties the cache.
+Single instance with all data in memory.
 
 > [!TIP]
 > Found a problem, or have an idea for this template?

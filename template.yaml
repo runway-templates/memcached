@@ -8,8 +8,7 @@ metadata:
   displayName: Memcached
   description: |
     In-memory key-value cache. Simple, fast, and multi-threaded. Single
-    instance, no persistence: a restart empties the cache. No login, so it
-    is not reachable from the internet.
+    instance, reachable from your apps on your organization's network.
   category: cache
   tags: [memcached, cache, kv, oss]
   logo: ./logo.svg
