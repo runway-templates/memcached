@@ -32,7 +32,7 @@ runway app show --app=my-memcached
 
 | Input | Default | Notes |
 | --- | --- | --- |
-| `image_tag` | `1.6.45-alpine` | Alpine or Debian (trixie) base |
+| `image_tag` | `1.6.47` | Debian (trixie) base |
 | `memory_mb` | `64` | Cache size. Keep it well below the plan's RAM |
 | `max_connections` | `1024` | Max open client connections |
 
