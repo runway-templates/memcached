@@ -4,7 +4,7 @@ kind: Template
 
 metadata:
   name: memcached
-  version: 0.1.0
+  version: 0.2.0
   displayName: Memcached
   description: |
     In-memory key-value cache. Simple, fast, and multi-threaded. Single
@@ -21,8 +21,9 @@ metadata:
 inputs:
   image_tag:
     type: string
-    default: "1.6.45-alpine"
+    default: "1.6.47"
     enum:
+      - "1.6.47"
       - "1.6.45-alpine"
       - "1.6.45-trixie"
     description: Memcached version. Nothing is kept on disk, so any change is safe.
